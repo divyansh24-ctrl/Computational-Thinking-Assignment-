@@ -1,0 +1,1 @@
+in change file we see both list changes but we opration on updated list bit also change the main list due to the shallow copy
